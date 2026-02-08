@@ -1,0 +1,223 @@
+# PRODUCT_REQUIREMENTS_DOCUMENT
+
+product:
+  name: SkillAlign AI
+  type: AI-powered web application
+  domain: Career Tech / NLP
+  version: 2.0
+
+---
+
+vision:
+  Enable students and job seekers to clearly understand their job readiness
+  and receive actionable guidance to improve their chances of selection,
+  without intimidation or overpromising outcomes.
+
+---
+
+problem_statement:
+  Many job applicants apply to roles without knowing whether their resume aligns
+  with job requirements. This leads to repeated rejections, low confidence, and
+  skill mismatch. Existing tools are either complex, opaque, or inaccessible.
+
+---
+
+objectives:
+  - Quantify resume and job description alignment
+  - Identify missing or weak skills
+  - Provide clear, actionable improvement suggestions
+  - Keep the system explainable, fast, and easy to use
+
+---
+
+target_users:
+  - College students
+  - Fresh graduates
+  - Entry-level job seekers
+  - Career guidance and placement cells
+
+---
+
+core_features:
+  - Resume and job description comparison
+  - Match percentage calculation
+  - Skill gap detection
+  - Resume improvement suggestions
+  - Clean and calming user interface
+
+---
+
+functional_requirements:
+
+  FR1:
+    description: Accept resume input as plain text or PDF
+    priority: High
+
+  FR2:
+    description: Accept job description input as plain text
+    priority: High
+
+  FR3:
+    description: Preprocess input text (lowercasing, stopword removal, tokenization)
+    priority: High
+
+  FR4:
+    description: Convert resume and job description text into numerical representations
+    priority: High
+
+  FR5:
+    description: Calculate an overall resume–job match score
+    priority: High
+
+  FR6:
+    description: Extract technical skills from the job description
+    priority: High
+
+  FR7:
+    description: Extract technical skills from the resume
+    priority: High
+
+  FR8:
+    description: Identify missing skills by comparing extracted skill sets
+    priority: High
+
+  FR9:
+    description: Generate actionable resume improvement suggestions
+    priority: High
+
+  FR10:
+    description: Display results in a clear, non-judgmental format
+    priority: High
+
+---
+
+non_functional_requirements:
+
+  performance:
+    response_time: "< 3 seconds on local machine"
+
+  usability:
+    design: Minimal, calm, beginner-friendly
+    language: Clear, non-intimidating
+
+  privacy:
+    data_storage: No permanent storage of user data
+    processing: In-memory only
+
+  reliability:
+    execution: Fully local, no external dependencies
+
+---
+
+ai_and_logic_design:
+
+  nlp_techniques:
+    - TF-IDF Vectorization
+    - Cosine Similarity
+    - Keyword-based Skill Extraction
+
+  match_detection:
+    method:
+      - Convert resume and job description into TF-IDF vectors
+      - Compute cosine similarity
+      - Convert similarity score into percentage
+
+  skill_gap_detection:
+    method:
+      - Maintain a predefined list of technical skills
+      - Extract required skills from job description
+      - Extract present skills from resume
+      - Identify skills present in JD but missing in resume
+
+  suggestion_generation:
+    logic:
+      - If skill is missing, suggest adding a project or experience using that skill
+      - If a core skill has low representation, suggest strengthening examples
+      - If resume structure lacks sections (projects, tools, certifications),
+        suggest adding them
+    constraint:
+      - Suggestions must be guidance-based, not outcome guarantees
+
+---
+
+data_handling:
+
+  inputs:
+    resume:
+      formats:
+        - Text
+        - PDF
+    job_description:
+      formats:
+        - Text
+
+  storage:
+    persistence: None
+    lifetime: Session-only
+
+---
+
+output_specification:
+
+  match_score:
+    type: Percentage
+    range: 0–100
+
+  missing_skills:
+    type: List of strings
+
+  improvement_suggestions:
+    type: List of short guidance statements
+
+---
+
+user_flow:
+
+  step_1: User provides resume input
+  step_2: User provides job description
+  step_3: User clicks "Analyze"
+  step_4: System processes inputs using NLP
+  step_5: System displays match score
+  step_6: System displays missing skills
+  step_7: System displays improvement suggestions
+
+---
+
+constraints:
+  - No authentication system
+  - No database
+  - No paid APIs
+  - No GPU dependency
+  - Must run fully offline
+
+---
+
+success_metrics:
+  - Accurate similarity score calculation
+  - Correct identification of missing skills
+  - Clear and understandable suggestions
+  - Positive user clarity and confidence
+
+---
+
+limitations:
+  - Does not evaluate soft skills
+  - Does not guarantee hiring outcomes
+  - Depends on quality of resume text
+  - Optimized primarily for technical roles
+
+---
+
+feasibility:
+  - Implementable within 2–3 hours
+  - Uses open-source tools only
+  - Suitable for hackathon environments
+  - Easy to demo and explain
+
+---
+
+future_enhancements:
+  - Resume rewriting assistance
+  - Learning resource recommendations
+  - Multi-job comparison
+  - User accounts and history tracking

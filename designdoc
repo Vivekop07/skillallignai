@@ -1,0 +1,240 @@
+Design Document: SkillAlign AI – Resume Skill Gap Analyzer
+1. Project Overview
+
+Product Name: SkillAlign AI
+Industry: AI / Career Tech / SaaS
+
+Design Philosophy:
+“Soft Guidance” — Avoid aggressive, corporate, or intimidating career platforms.
+The interface should feel calm, intelligent, and supportive, guiding users toward improvement rather than judging them.
+
+Goal:
+To build trust with students and job seekers by presenting AI-driven insights in a clean, premium, and reassuring interface that feels more like a mentor than a screening system.
+
+2. Visual Identity & Brand Voice
+Brand Voice
+
+Professional yet Encouraging
+
+Speaks to students, fresh graduates, and early professionals
+
+Confident in AI capability but non-intimidating
+
+Avoids harsh rejection language (e.g., “Low Match”)
+
+Uses constructive language (e.g., “Opportunities to Improve”)
+
+Color Palette
+
+Primary Background:
+
+#0B0B0B or #0E0E0E (Deep Charcoal Black)
+Provides a modern, distraction-free canvas.
+
+Accent Color (Guidance Glow):
+
+Soft Teal / Cyan: #00E5FF
+
+Mint Green (Success State): #9EFFC6
+
+Used for:
+
+Match percentage highlights
+
+Progress indicators
+
+Positive feedback states
+
+Neutral Text:
+
+Headlines: #FFFFFF
+
+Body Text: #9A9A9A (Soft gray to reduce eye strain)
+
+Surface / Card Color:
+
+#141414 with subtle border #2A2A2A
+Creates depth without harsh contrast.
+
+3. Typography
+
+Headlines:
+
+Satoshi / Bricolage Grotesque
+Large, confident, minimal letter spacing
+Used for section titles and match score emphasis.
+
+Body Text:
+
+Inter / Albert Sans
+Highly readable and neutral.
+
+Monospace Accents:
+
+JetBrains Mono / Space Mono
+Used sparingly for:
+
+Skill tags
+
+Match percentage
+
+Technical insights
+
+4. Layout Structure
+
+The website follows a single-page, task-focused flow with smooth transitions.
+
+Hero Section
+
+Visual:
+A soft 3D abstract object (glass orb or layered cards) representing “alignment” or “matching,” subtly animated.
+
+Headline Example:
+“Understand your job readiness — clearly.”
+
+Subtext:
+“AI-powered resume analysis that highlights strengths and uncovers skill gaps.”
+
+Primary CTA:
+“Analyze My Resume”
+
+Soft glow
+
+Rounded corners
+
+Calm hover animation
+
+Analyzer Section (Core Experience)
+
+Layout:
+Two-column layout:
+
+Left: Resume input
+
+Right: Job description input
+
+Design Style:
+
+Glassmorphism cards
+
+Semi-transparent surfaces
+
+Soft borders and blur
+
+Results Section
+
+Displayed only after analysis.
+
+Components:
+
+Match Score (large, calm typography)
+
+Missing Skills as pill-shaped tags
+
+Improvement suggestions in friendly tone
+
+Visual Language:
+No red warnings.
+Use neutral or green tones to indicate growth areas.
+
+Trust & Credibility Section
+
+“How it works” in 3 simple steps
+
+Icons instead of heavy diagrams
+
+Minimal text
+
+5. Interaction & Motion Design
+
+Motion should feel gentle and informative, never urgent.
+
+Core Motion Principles
+
+Hover Effects:
+Buttons softly expand with a subtle glow.
+
+Transitions:
+Blur-to-focus animation when results appear.
+
+Progress Feedback:
+Smooth loading animation while analysis runs.
+
+Scrolling:
+Light parallax on hero visuals.
+
+6. Component Design System
+
+Design Methodology: Atomic Design
+
+Core Components
+
+Primary CTA Button (glow, rounded)
+
+Input Fields (soft focus state)
+
+Skill Tags (pill-shaped, muted glow)
+
+Result Cards
+
+Progress Indicator
+
+Visual Constants
+
+Border Radius: 16px–24px
+
+Backdrop Blur: 16px–20px
+
+Shadow: Soft, diffused neon glow
+
+7. Grid & Responsiveness
+
+Desktop: 12-column grid (1440px)
+
+Tablet: 8-column grid
+
+Mobile: Single-column flow
+
+Mobile design prioritizes:
+
+Readability
+
+Thumb-friendly CTAs
+
+Simplified animations
+
+8. Accessibility & Usability
+
+High contrast text
+
+No flashing or aggressive colors
+
+Clear language (no HR jargon)
+
+Keyboard-friendly navigation
+
+9. Target Audience Takeaways
+
+Students & Freshers:
+Feel guided, not judged.
+
+Career Switchers:
+Gain clarity without overwhelm.
+
+Placement Cells:
+See a professional, credible tool.
+
+Judges / Reviewers:
+Recognize clean UX, strong design intent, and thoughtful AI presentation.
+
+10. Emotional Outcome
+
+The user should leave feeling:
+
+Informed
+
+Calm
+
+Motivated to improve
+
+Confident in the AI’s guidance

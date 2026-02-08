@@ -1,0 +1,190 @@
+# TECH_STACK (LOCAL-FIRST)
+
+project_name: SkillAlign AI – Resume Skill Gap Analyzer
+project_type: AI-powered local web application
+development_mode: Local development first, optional cloud deployment later
+context: Short-duration hackathon + AI code generation
+
+---
+
+philosophy:
+  - Build everything locally
+  - Avoid unnecessary infrastructure
+  - Keep setup minimal and deterministic
+  - Ensure the entire project can be completed end-to-end on a single machine
+
+---
+
+runtime_environment:
+  operating_system:
+    - Windows
+    - macOS
+    - Linux
+  python_version: ">=3.9"
+  environment_management:
+    - venv (Python virtual environment)
+
+---
+
+frontend:
+  framework: Streamlit
+  execution_mode: Local server
+  justification:
+    - Runs locally with a single command
+    - No frontend-backend separation required
+    - Ideal for rapid prototyping and demos
+  ui_capabilities:
+    - Text areas for resume and job description
+    - File uploader for PDF resumes
+    - Action button (Analyze)
+    - Result display sections (score, skills, suggestions)
+    - Loading indicator during processing
+
+---
+
+backend:
+  architecture: Monolithic (single Python app)
+  language: Python
+  execution: Same process as frontend (Streamlit runtime)
+  justification:
+    - Simplifies development
+    - Reduces coordination overhead
+    - Easy for AI tools to reason about
+
+---
+
+ai_ml:
+  domain: Natural Language Processing (NLP)
+  libraries:
+    - scikit-learn
+    - nltk (optional)
+  models_and_techniques:
+    - TF-IDF Vectorization
+    - Cosine Similarity
+    - Rule-based skill keyword matching
+  constraints:
+    - CPU-only execution
+    - No external APIs
+  justification:
+    - Lightweight and fast
+    - Fully explainable
+    - Works reliably offline
+
+---
+
+data_processing:
+  resume_input:
+    supported_formats:
+      - Plain text
+      - PDF
+    handling:
+      - Extract text locally
+      - Store temporarily in memory
+  job_description_input:
+    supported_formats:
+      - Plain text
+    handling:
+      - In-memory processing only
+
+---
+
+storage:
+  persistence: None
+  mode: Stateless
+  justification:
+    - No login system
+    - No history tracking
+    - Improves privacy
+    - Simplifies local development
+
+---
+
+local_file_structure:
+  root:
+    - app.py
+    - requirements.txt
+    - utils/
+    - data/
+    - README.md
+  description:
+    app.py: Main Streamlit application
+    utils/: NLP logic and helper functions
+    data/: Sample resumes and job descriptions (optional)
+
+---
+
+dependency_management:
+  tool: pip
+  file: requirements.txt
+  installation_method:
+    - pip install -r requirements.txt
+
+---
+
+execution_instructions:
+  steps:
+    - Create virtual environment
+    - Install dependencies
+    - Run: streamlit run app.py
+  expected_output:
+    - Local web app running on localhost
+
+---
+
+testing_strategy:
+  approach: Manual local testing
+  test_inputs:
+    - Sample resumes
+    - Sample job descriptions
+  validation_points:
+    - Match score calculation
+    - Missing skill detection
+    - UI clarity and responsiveness
+
+---
+
+security_and_privacy:
+  data_policy:
+    - No data stored on disk
+    - No data sent externally
+  threat_model:
+    - Local-only execution minimizes risk
+
+---
+
+cloud_deployment (optional_future):
+  platforms:
+    - Streamlit Cloud
+    - Render
+  requirement:
+    - No code changes required
+    - Only configuration-based deployment
+
+---
+
+constraints:
+  - No database
+  - No authentication
+  - No paid APIs
+  - No GPU dependency
+  - Must run fully offline
+
+---
+
+completion_estimate:
+  local_setup: 10 minutes
+  core_nlp_logic: 60 minutes
+  ui_integration: 45 minutes
+  testing_and_polish: 30 minutes
+  total_estimated_time: ~2.5 hours
+
+---
+
+handoff_note_for_ai_agents:
+  This project is designed to be implemented entirely locally.
+  Generate a TODO list that:
+    - Sets up the environment
+    - Implements NLP logic
+    - Builds the Streamlit UI
+    - Connects inputs to outputs
+    - Adds basic error handling
