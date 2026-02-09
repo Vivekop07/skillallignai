@@ -1,0 +1,20 @@
+
+Job Title: Python Developer (AI/ML)
+
+Description:
+We are looking for a skilled Python Developer to join our AI team. The ideal candidate should have strong experience with Python and machine learning libraries.
+
+Responsibilities:
+- Develop and maintain AI models using TensorFlow and PyTorch.
+- Build scalable web applications using Django or FastAPI.
+- Collaborate with data scientists to deploy models.
+- Optimize application performance and ensure code quality.
+
+Requirements:
+- Proficiency in Python and object-oriented programming.
+- Experience with Machine Learning frameworks like TensorFlow, PyTorch, or Scikit-learn.
+- Strong knowledge of web frameworks such as Django, Flask, or FastAPI.
+- Familiarity with containerization tools like Docker and Kubernetes.
+- Experience with cloud platforms (AWS, Azure, or Google Cloud) is a plus.
+- Good understanding of SQL and database management.
+- Strong problem-solving skills and ability to work in a team.

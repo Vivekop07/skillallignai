@@ -1,0 +1,26 @@
+
+Full Name: Jane Doe
+Email: jane.doe@example.com
+Phone: (555) 123-4567
+
+Summary:
+Motivated Software Developer with experience in Python and Data Analysis. Skilled in building web applications using Flask and working with data using Pandas and NumPy. Passionate about AI and Machine Learning.
+
+Skills:
+- Languages: Python, JavaScript, SQL
+- Frameworks: Flask, React
+- Tools: Git, Docker, Jupyter Notebooks
+- Libraries: Pandas, NumPy, Scikit-learn, Matplotlib
+
+Experience:
+Junior Developer | Tech Corp
+- Developed RESTful APIs using Flask.
+- Analyzed large datasets using Pandas to identify trends.
+- Collaborated with the frontend team to integrate React components.
+
+Projects:
+- E-commerce Website: Built a full-stack e-commerce site with Python and SQL.
+- Data Visualization Dashboard: Created interactive charts using Matplotlib.
+
+Education:
+Bachelor of Science in Computer Science | University of Tech
